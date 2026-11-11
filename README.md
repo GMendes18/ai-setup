@@ -11,6 +11,7 @@ Para recriar o setup numa máquina nova: `./install.sh`.
 |---|---|---|
 | [aprofundar-prompt](skills/aprofundar-prompt/SKILL.md) | Antes de executar, pensa como um profissional de topo e reescreve o prompt mais profundo (não maior). | `/aprofundar-prompt` · `$aprofundar-prompt` |
 | [qa-lancamento](skills/qa-lancamento/SKILL.md) | Review de lançamento com 5 usuários simulados num navegador real, correção em uma passada e nova rodada para provar. | `/qa-lancamento` · `$qa-lancamento` |
+| [estudio-conteudo-ia](skills/estudio-conteudo-ia/SKILL.md) | Entrevista em blocos e gera o `PROMPT_INSTALACAO.md` para o bot builder do OpenBot montar um estúdio de animação com IA (Coordenação, Arte, Produção, Revisão e Publicação), com ferramentas gratuitas (Chatterbox, Rhubarb, whisper.cpp, Remotion, Postiz). | `/estudio-conteudo-ia` · `$estudio-conteudo-ia` |
 
 Ficam em `skills/` e são linkadas em `~/.claude/skills` (Claude Code) e
 `~/.agents/skills` (Codex) pelo `install.sh`.
