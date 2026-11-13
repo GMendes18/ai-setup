@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+import path from 'path';
+import fs from 'fs';
+import { startServer, CHROME_ARGS } from './serve.mjs';
+const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const srv = await startServer(root);
+const browser = await chromium.launch({ channel: 'chrome', headless: true, args: CHROME_ARGS });
+const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+await page.goto(`http://127.0.0.1:${srv.port}/index.html?blur=1`);
+await page.waitForFunction(() => window.READY || window.BOOT_ERR);
+const d = await page.evaluate(() => ({ END: window.END, EV: window.EV, holds: window.__holds }));
+fs.writeFileSync(process.argv[2], JSON.stringify(d, null, 1));
+console.log(d.EV.length, 'eventos, END', d.END);
+await browser.close(); srv.close();
