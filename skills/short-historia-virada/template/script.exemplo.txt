@@ -1,0 +1,16 @@
+HOOK|Every night this army lit fewer cooking fires, and the enemy couldn't stop laughing.
+SETUP|So this general can't even walk, because his jealous old classmate had his kneecaps taken out,
+SETUP|and now he's riding in a cart, leading a hundred thousand soldiers deep into that classmate's land,
+SETUP|and every morning the classmate counts the fire pits they left behind, a hundred thousand, then fifty thousand, and he laughs,
+MOCKER|"His soldiers run away faster than he ever could!"
+HERO|The general just smiles and says, "Fewer tomorrow."
+ESC|So the next day, thirty thousand, and now he's sure, "Half his army quit, let's go catch the rest!"
+ESC|so he leaves his slow foot soldiers behind and races ahead with just his fastest riders,
+ESC|like a dad who drives off and forgets the kids at the gas station,
+ESC|while the general peels the bark off one big tree in a narrow pass, writes on it, and hides ten thousand archers in the cliffs,
+YOUSEE|You see, you can't count an army, but you can count its dinner,
+YOUSEE|like a pizza place with half the tables empty, you'd think everybody left,
+YOUSEE|but nobody had, and the only army that shrank was the classmate's, because he left it behind,
+PAYOFF|That night he rides into the pass and finds the tree with writing on it,
+PAYOFF|too dark to read, so he lights a torch, and it says, "You die under this tree,"
+PAYOFF|and the archers had one order, shoot at the first light, so the torch he lit to read it was the signal.

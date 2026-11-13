@@ -12,6 +12,7 @@ Para recriar o setup numa máquina nova: `./install.sh`.
 | [aprofundar-prompt](skills/aprofundar-prompt/SKILL.md) | Antes de executar, pensa como um profissional de topo e reescreve o prompt mais profundo (não maior). | `/aprofundar-prompt` · `$aprofundar-prompt` |
 | [qa-lancamento](skills/qa-lancamento/SKILL.md) | Review de lançamento com 5 usuários simulados num navegador real, correção em uma passada e nova rodada para provar. | `/qa-lancamento` · `$qa-lancamento` |
 | [estudio-conteudo-ia](skills/estudio-conteudo-ia/SKILL.md) | Entrevista em blocos e gera o `PROMPT_INSTALACAO.md` para o bot builder do OpenBot montar um estúdio de animação com IA (Coordenação, Arte, Produção, Revisão e Publicação), com ferramentas gratuitas (Chatterbox, Rhubarb, whisper.cpp, Remotion, Postiz). | `/estudio-conteudo-ia` · `$estudio-conteudo-ia` |
+| [short-historia-virada](skills/short-historia-virada/SKILL.md) | Short vertical narrado "história real com virada" (1080x1920, 55-75 s): personagens 2D dentro de cenários 3D toon em three.js, voz Kokoro local, legendas, trilha e efeitos sintetizados. Traz o projeto das fogueiras como template, com scripts de voz, render (Chrome + WebCodecs) e master. Sem IA de imagem, tudo grátis. | `/short-historia-virada` · `$short-historia-virada` |
 
 Ficam em `skills/` e são linkadas em `~/.claude/skills` (Claude Code) e
 `~/.agents/skills` (Codex) pelo `install.sh`.
@@ -40,5 +41,6 @@ Ficam em `skills/` e são linkadas em `~/.claude/skills` (Claude Code) e
 
 - **Prompt mais profundo antes de executar** → `aprofundar-prompt`.
 - **QA antes de lançar** → `qa-lancamento`.
+- **Short animado de história real com virada** → `short-historia-virada` (pitch → roteiro → voz → cenários 3D → render → som → upload).
 - **Vídeo** → `hyperframes` para HTML/CSS → MP4 ou Remotion (`remotion-best-practices`) para vídeo em React; `remotion-to-hyperframes` converte entre os dois.
 - **UI nova ou redesign** → `impeccable` (ou `antiwebslop`) para direção e crítica, referências em Refcat/mkdir.directory, `emil-design-eng` para animação, e no fim `qa-lancamento`.
