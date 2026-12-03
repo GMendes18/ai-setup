@@ -36,9 +36,14 @@ Ficam em `skills/` e são linkadas em `~/.claude/skills` (Claude Code) e
 - [MotionVideo](https://motionvideo.xyz/pt): vitrine de vídeos com motion gerados por IA, com o prompt e as skills usadas em cada um. Bom para vídeos com HyperFrames ou Remotion.
 - [Emil Kowalski skills](https://github.com/emilkowalski/skills): também serve de referência de animação e acabamento.
 
+## Guias
+
+- [Vídeo 3D premium com IA, sem IA de vídeo](referencias/video-3d-blender-ia.md): Blender + Cycles controlado por Python pelo Claude Code, render em GPU no Modal, som com ElevenLabs e FFmpeg. Princípios da Pixar (atuação, câmera, foco, motion blur, luz), fluxo em 7 passos e os prompts de cada um. Fonte: [@ogabezim](https://x.com/ogabezim/status/2128277215653552240).
+
 ## Workflows
 
 - **Prompt mais profundo antes de executar** → `aprofundar-prompt`.
 - **QA antes de lançar** → `qa-lancamento`.
 - **Vídeo** → `hyperframes` para HTML/CSS → MP4 ou Remotion (`remotion-best-practices`) para vídeo em React; `remotion-to-hyperframes` converte entre os dois.
+- **Vídeo 3D "de verdade" (sem gerador de vídeo)** → [guia Blender + IA](referencias/video-3d-blender-ia.md): referência → teste do personagem → roteiro com tempo → animação em prévia → render no Modal → som → revisão com print.
 - **UI nova ou redesign** → `impeccable` (ou `antiwebslop`) para direção e crítica, referências em Refcat/mkdir.directory, `emil-design-eng` para animação, e no fim `qa-lancamento`.
